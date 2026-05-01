@@ -1,13 +1,4 @@
 node_modules/
 .env
 npm-debug.log*
-.env.example
-.env.example
-.env.example
-.gitattributes
-.gitattributes
-*.md
-src/server.js
-src/data/seedProjects.js
-src/models/Project.js
-src/data/seedProjects.js
+# Baki files rehne do, par src/ ki koi file yahan nahi honi chahiye
